@@ -1,4 +1,4 @@
-# Add Fields functionality
+## Add Fields functionality
 
 `$(document).on('click', '.add_fields', function(e) {`
 
@@ -11,3 +11,22 @@
   * while(count) (75 & 76)
 
 First run of the `regexP_braced` & `regexp_underscord` is singular & second run is pluralized.
+
+## Second step *skip*
+
+These could easily be one method with two arguments
+```
+  var newcontent_braced = function(id) {
+    return '[' + id + ']$1';
+  }
+
+  var newcontent_underscord = function(id) {
+    return '_' + id + '_$1';
+  }
+```
+
+## Flow Pattern 
+
+`$(document).on('click', '.add_fields'`
+
+Replace raw `.replace` should only be 2 instances called 
