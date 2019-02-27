@@ -9,4 +9,5 @@
   * new_content == content (62 & 63)
   * post if (from above) (67 & 68)
   * while(count) (75 & 76)
-* The initial `var $this ... ` seems to
+
+First run of the `regexP_braced` & `regexp_underscord` is singular & second run is pluralized.
