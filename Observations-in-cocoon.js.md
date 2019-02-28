@@ -30,3 +30,5 @@ These could easily be one method with two arguments
 `$(document).on('click', '.add_fields'`
 
 Replace raw `.replace` should only be 2 instances called 
+
+At the very list new_id(id) can be wrapped into the call 2nd argument call for replace
